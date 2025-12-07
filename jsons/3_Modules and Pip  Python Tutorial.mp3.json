@@ -1,1 +1,2511 @@
-{"chunks": [{"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 0.0, "end": 2.6, "text": " Welcome back to 100 days of code."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 2.6, "end": 5.44, "text": " In today's video, we'll talk about modules."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 5.44, "end": 7.2, "text": " And what is PIP?"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 7.2, "end": 9.84, "text": " Modules are basically used to borrow other people's code."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 9.84, "end": 14.120000000000001, "text": " That means you can use someone else's code in your Python program"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 14.120000000000001, "end": 15.24, "text": " with the help of modules."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 15.24, "end": 16.56, "text": " There are two types of modules."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 16.56, "end": 18.0, "text": " We have built-in modules."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 18.0, "end": 19.72, "text": " And we have external modules"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 19.72, "end": 21.88, "text": " which are installed with the help of PIP."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 21.88, "end": 24.8, "text": " External modules are those codes that people have written"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 24.8, "end": 28.32, "text": " and they want you to use their code in your Python program."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 28.32, "end": 30.36, "text": " Let's say I'm using this phone."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 30.36, "end": 32.12, "text": " I don't know what's going on inside this phone"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 32.12, "end": 34.24, "text": " and how it's working."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 34.24, "end": 36.12, "text": " But I'm still able to use this phone."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 36.12, "end": 38.120000000000005, "text": " This is an external module for me."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 38.120000000000005, "end": 39.92, "text": " I don't know what its implementation is."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 39.92, "end": 41.120000000000005, "text": " But I'm able to use it."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 41.120000000000005, "end": 42.92, "text": " Built-in modules, on the other hand,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 42.92, "end": 46.64, "text": " are those modules that are shipped with the Python programming language."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 46.64, "end": 49.8, "text": " That means you don't need to install them externally."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 49.8, "end": 54.96, "text": " We use modules because we don't want to code every basic thing from scratch."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 54.96, "end": 57.84, "text": " If you're working in a big machine learning program,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 57.84, "end": 61.32, "text": " if you're making a self-driving car with artificial intelligence,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 61.32, "end": 65.04, "text": " you won't want to write a program to get an average of 10 numbers."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 65.04, "end": 68.48, "text": " Or you can write a program to get a geometric mean of 10 numbers again."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 68.48, "end": 69.88000000000001, "text": " It can have a human error."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 69.88000000000001, "end": 73.12, "text": " This code is written inside the modules."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 73.12, "end": 74.36, "text": " It's well-tested."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 74.36, "end": 75.96000000000001, "text": " It's written by experts."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 75.96000000000001, "end": 78.48, "text": " And because a lot of people have used it,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 78.48, "end": 80.96000000000001, "text": " there are very few chances of errors."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 80.96000000000001, "end": 83.36, "text": " Now, if you want, you can write a program from scratch"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 83.36, "end": 84.56, "text": " for your understanding."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 84.60000000000001, "end": 87.36, "text": " But if you use modules,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 87.36, "end": 89.16, "text": " you'll save time and effort."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 89.16, "end": 91.68, "text": " And you'll be able to work on a big thing."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 91.68, "end": 94.56, "text": " Let's go to the computer screen and install some modules"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 94.56, "end": 97.08, "text": " and see how they work."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 97.08, "end": 98.24000000000001, "text": " Let's get started."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 107.48, "end": 109.76, "text": " So guys, I'm inside my computer screen."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 109.76, "end": 113.04, "text": " And I'll open my Day 3 raffle here quickly."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 113.04, "end": 117.12, "text": " And here you'll get to see this video that I'm recording right now."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 117.12, "end": 119.4, "text": " But because this video is not recorded here,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 119.4, "end": 120.4, "text": " I'll put it aside."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 120.4, "end": 121.80000000000001, "text": " You'll get to see the video here."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 121.80000000000001, "end": 122.80000000000001, "text": " By the way, tell me."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 122.80000000000001, "end": 124.24000000000001, "text": " And along with that,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 124.24000000000001, "end": 126.36000000000001, "text": " I'll adjust it like this."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 126.36000000000001, "end": 129.6, "text": " You can adjust it as you like."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 129.6, "end": 131.28, "text": " I want to tell you quickly"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 131.28, "end": 134.04000000000002, "text": " what modules are in Python."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 134.04000000000002, "end": 138.52, "text": " Whenever you write any code in Python programming language,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 138.52, "end": 139.84, "text": " you can write it in two ways."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 139.84, "end": 141.72, "text": " Either you're writing that code yourself"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 141.72, "end": 144.2, "text": " or you can take help from modules."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 144.2, "end": 147.0, "text": " If you've installed Python in your computer"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 147.0, "end": 148.84, "text": " and you go to your terminal"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 148.84, "end": 150.16, "text": " and you write pip,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 150.16, "end": 152.12, "text": " you'll get to see a utility."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 152.12, "end": 155.0, "text": " Because I'm in Mac, pip3 will work in my computer."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 155.0, "end": 157.36, "text": " If you're in Linux or Mac, pip3 will work."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 157.36, "end": 159.07999999999998, "text": " Pip works in Windows."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 159.07999999999998, "end": 161.16, "text": " But you can see here, as soon as I wrote pip3,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 161.16, "end": 163.4, "text": " I got to see a lot of things here."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 163.4, "end": 166.48, "text": " If I write pip3 install pandas,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 166.48, "end": 168.8, "text": " now you don't need to know what pandas is,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 168.8, "end": 170.12, "text": " what I'm writing."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 170.16, "end": 172.88, "text": " So you can see here, it's collecting pandas."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 172.88, "end": 176.4, "text": " It's downloading a package from 1.1 MBPS."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 176.4, "end": 178.44, "text": " Let me explain what's going on here."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 178.44, "end": 180.48000000000002, "text": " When I write pip install pandas,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 180.48000000000002, "end": 183.12, "text": " then I command my pip"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 183.12, "end": 185.72, "text": " that I want to install a package named pandas."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 185.72, "end": 186.72, "text": " Now what is pandas?"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 186.72, "end": 188.4, "text": " It's a data analysis library,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 188.4, "end": 190.12, "text": " as you can see here."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 190.12, "end": 191.52, "text": " But let me tell you"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 191.52, "end": 194.6, "text": " that you can use a lot of modules in the same way."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 194.6, "end": 197.36, "text": " Look here, I've used pandas."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 197.36, "end": 199.64000000000001, "text": " Now, this is a way to explain"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 200.04, "end": 201.92, "text": " what pip is."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 201.92, "end": 205.32, "text": " When you were a kid, your mom used to send you things."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 205.32, "end": 207.23999999999998, "text": " And she used to tell you to go get milk,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 207.23999999999998, "end": 208.48, "text": " go get yogurt,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 208.48, "end": 210.39999999999998, "text": " or get bread, get butter."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 210.39999999999998, "end": 212.27999999999997, "text": " And whatever you brought home,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 212.27999999999997, "end": 213.67999999999998, "text": " it was available at your house."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 213.67999999999998, "end": 216.04, "text": " So you were basically the package manager of your house."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 216.04, "end": 217.56, "text": " Whatever you needed,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 217.56, "end": 219.83999999999997, "text": " you brought it from a useful place and kept it at home."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 219.83999999999997, "end": 222.39999999999998, "text": " In the same way, pip is a package manager."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 222.39999999999998, "end": 223.44, "text": " Whatever you need,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 223.44, "end": 224.51999999999998, "text": " it brings it from the internet"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 224.51999999999998, "end": 227.04, "text": " and installs it in your Python interpreter."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 227.04, "end": 229.76, "text": " For example, it has installed pandas here,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 229.76, "end": 231.0, "text": " as you can see."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 231.0, "end": 233.23999999999998, "text": " Now I can use pandas."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 233.23999999999998, "end": 235.48, "text": " But do you need to bring everything?"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 235.48, "end": 237.68, "text": " If you need a refrigerator,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 237.68, "end": 239.32, "text": " then there is a refrigerator in almost every house."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 239.32, "end": 242.56, "text": " And you don't need to bring the refrigerator from outside."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 242.56, "end": 244.48, "text": " It is a built-in module."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 244.48, "end": 245.92, "text": " It is available in your house."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 245.92, "end": 247.6, "text": " There is a needle in every house."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 247.6, "end": 248.6, "text": " There is a needle thread."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 248.6, "end": 249.88, "text": " There is a spoon in every house."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 249.88, "end": 250.79999999999998, "text": " There is a plate in every house."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 250.79999999999998, "end": 252.6, "text": " So these are all built-in modules."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 252.6, "end": 253.68, "text": " They are available in every house."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 253.68, "end": 256.28, "text": " So you don't need to bring it from outside every time."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 256.32, "end": 258.76, "text": " The same way, built-in modules and external modules work."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 258.76, "end": 260.35999999999996, "text": " So whatever module we need to install,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 260.35999999999996, "end": 262.4, "text": " we can install it with the help of pip."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 262.4, "end": 264.35999999999996, "text": " And after that, if I write Python 3 here,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 264.35999999999996, "end": 266.23999999999995, "text": " and if you are in Windows, then write Python."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 266.23999999999995, "end": 269.0, "text": " So you will get to see Python 3.11 in this way."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 269.0, "end": 270.71999999999997, "text": " Let me zoom in a little."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 270.71999999999997, "end": 271.55999999999995, "text": " Yes, it's fine now."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 271.55999999999995, "end": 273.71999999999997, "text": " So if I write import pandas here,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 273.71999999999997, "end": 275.96, "text": " then you see, I will not get to see the error."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 275.96, "end": 278.96, "text": " But if I write import sklearn here,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 278.96, "end": 280.44, "text": " then I will get to see the error."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 280.44, "end": 281.52, "text": " Module not found error."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 281.52, "end": 283.4, "text": " No module named sklearn."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 283.44, "end": 286.32, "text": " This happened because this module was not present in my computer."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 286.32, "end": 288.15999999999997, "text": " Now don't worry at all,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 288.15999999999997, "end": 289.47999999999996, "text": " what are all these things being written?"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 289.47999999999996, "end": 290.52, "text": " You won't understand."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 290.52, "end": 291.28, "text": " I know."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 291.28, "end": 293.35999999999996, "text": " I'm just telling you for your understanding"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 293.35999999999996, "end": 295.52, "text": " how modules are grabbed."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 295.52, "end": 297.47999999999996, "text": " So I will come out of Python's wrapper."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 297.47999999999996, "end": 298.28, "text": " I will write exit."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 298.28, "end": 300.59999999999997, "text": " Now if I want to install sklearn,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 300.59999999999997, "end": 303.79999999999995, "text": " then I will write pip3 install scikit-learn."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 303.79999999999995, "end": 306.0, "text": " Now when I use the package, I will write sklearn."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 306.0, "end": 308.4, "text": " But I will install it in the name of scikit-learn."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 308.4, "end": 309.71999999999997, "text": " So you can see it is installing."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 309.71999999999997, "end": 311.59999999999997, "text": " And it is installing at a very good speed."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 311.6, "end": 315.16, "text": " And now if I write python3 and import sklearn,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 315.16, "end": 316.20000000000005, "text": " then my work will be done."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 316.20000000000005, "end": 318.16, "text": " Now it is installing some dependencies,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 318.16, "end": 319.84000000000003, "text": " which may take some time."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 319.84000000000003, "end": 320.48, "text": " What is sklearn?"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 320.48, "end": 321.8, "text": " It is a machine learning library."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 321.8, "end": 322.96000000000004, "text": " Are we using it now?"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 322.96000000000004, "end": 324.16, "text": " Not just yet."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 324.16, "end": 324.72, "text": " Okay."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 324.72, "end": 327.04, "text": " So if I write sklearn here,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 327.04, "end": 330.40000000000003, "text": " then you will get to see the machine learning library in Python."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 330.40000000000003, "end": 331.88, "text": " We will do everything."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 331.88, "end": 332.64000000000004, "text": " We will make a blast."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 332.64000000000004, "end": 333.8, "text": " You don't worry."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 333.8, "end": 336.72, "text": " A lot of people are commenting to me right now that it is running very slow."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 336.72, "end": 338.36, "text": " We know a lot of things."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 338.36, "end": 339.8, "text": " I meet them after a few days."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 339.8, "end": 341.8, "text": " And when the difficulty level increases a little,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 341.8, "end": 343.08, "text": " and there will be an understanding,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 343.08, "end": 344.04, "text": " then it is guaranteed."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 344.04, "end": 345.92, "text": " You follow me step by step all day."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 345.92, "end": 348.12, "text": " Here I want to show you,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 348.12, "end": 350.68, "text": " as soon as it is installed,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 350.68, "end": 353.08000000000004, "text": " and I will write python3 after this,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 353.08000000000004, "end": 355.08000000000004, "text": " I want to show you import sklearn."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 355.08000000000004, "end": 359.92, "text": " The import sklearn will work here."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 359.92, "end": 361.08000000000004, "text": " You see, I will import sklearn."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 361.08000000000004, "end": 361.68, "text": " It will work."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 361.68, "end": 362.52, "text": " No, no error will come."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 362.52, "end": 363.0, "text": " Okay."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 363.0, "end": 364.72, "text": " So I will exit it here."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 364.72, "end": 369.52, "text": " Now this thing that we are able to see by writing python3 here,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 369.52, "end": 370.52, "text": " this is a repl."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 370.52, "end": 371.52, "text": " This is a repl."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 371.52, "end": 375.52, "text": " Repl means read, evaluate, print loop."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 375.52, "end": 376.24, "text": " Okay."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 376.24, "end": 377.52, "text": " We will not use it."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 377.52, "end": 378.84, "text": " We will write proper programs."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 378.84, "end": 382.03999999999996, "text": " And we will execute it by writing python scripts."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 382.03999999999996, "end": 383.84, "text": " And for this, I am using replit."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 383.84, "end": 385.52, "text": " Can you do it without replit?"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 385.52, "end": 386.91999999999996, "text": " Absolutely it is possible."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 386.91999999999996, "end": 390.64, "text": " But I am using replit because replit is very convenient."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 390.64, "end": 390.91999999999996, "text": " Okay."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 390.91999999999996, "end": 394.64, "text": " So I will make a file here called main.py."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 394.64, "end": 397.03999999999996, "text": " And I will take the output of this console here."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 397.03999999999996, "end": 399.44, "text": " You see, as soon as I drag it and leave it here,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 399.44, "end": 401.04, "text": " I will get to see the output here."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 401.04, "end": 403.04, "text": " You will also get to see my video here."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 403.04, "end": 405.24, "text": " Which is going to be super convenient for you."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 405.24, "end": 408.24, "text": " So in main.py, what I will simply write here,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 408.24, "end": 410.24, "text": " I will write import pandas here."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 410.24, "end": 412.04, "text": " And you know what is the best thing about replit?"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 412.04, "end": 415.44, "text": " As soon as I run it, it will detect that there is no pandas."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 415.44, "end": 417.44, "text": " So it will automatically install it."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 417.44, "end": 419.64, "text": " So don't be confused that why there is no error."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 419.64, "end": 424.84, "text": " The error did not come because replit has started installing it for your convenience."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 424.84, "end": 428.44, "text": " Replit wants you to have convenience when you are programming."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 428.44, "end": 430.24, "text": " But it is important for you to have concepts."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 430.24, "end": 432.44, "text": " If you run it here, you will get to see the error."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 432.44, "end": 434.04, "text": " Like I showed you."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 434.04, "end": 438.04, "text": " But in replit, you see, it has started installing pandas automatically for me."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 438.04, "end": 441.44, "text": " Because replit knows that if I have imported pandas,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 441.44, "end": 443.64, "text": " then definitely I want to use pandas."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 443.64, "end": 446.24, "text": " So why not install it automatically?"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 446.24, "end": 448.84, "text": " Which I think is a very good thing about replit."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 448.84, "end": 451.44, "text": " So it has installed pandas in python."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 451.44, "end": 454.84, "text": " Now I will write print hi here."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 454.84, "end": 455.64, "text": " I write something like this."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 455.64, "end": 457.84, "text": " And now when I run it, it has been installed."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 457.84, "end": 460.64, "text": " Because pandas hi is visible here."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 460.64, "end": 462.64, "text": " So this is the specialty of replit."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 462.64, "end": 466.23999999999995, "text": " Now here for your convenience, I have written in the text that"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 466.23999999999995, "end": 468.03999999999996, "text": " module is like a code library."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 468.03999999999996, "end": 469.03999999999996, "text": " Which someone else has written."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 469.03999999999996, "end": 471.84, "text": " And you can bring it in your program by using the import keyword."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 471.84, "end": 473.84, "text": " I will tell you more about this."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 473.84, "end": 475.64, "text": " Built-in modules and external modules."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 475.64, "end": 476.84, "text": " There are two types of modules."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 476.84, "end": 480.03999999999996, "text": " Built-in modules are those which are shipped with python programming language."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 480.03999999999996, "end": 483.64, "text": " So let's write built-in modules in python."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 483.64, "end": 486.64, "text": " And let's see which modules are built-in in python."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 486.64, "end": 489.44, "text": " Which modules are there which I don't need to install again and again."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 489.44, "end": 492.24, "text": " See here the list of all the modules has come."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 492.24, "end": 495.44, "text": " You can see here that there is a module named hashlib."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 495.44, "end": 496.03999999999996, "text": " Let's use it."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 496.03999999999996, "end": 498.03999999999996, "text": " Let's import it as hashlib."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 498.03999999999996, "end": 500.84, "text": " And let's see that when I import hashlib,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 500.84, "end": 502.44, "text": " will it be installed?"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 502.44, "end": 504.44, "text": " So you see, as soon as I run it,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 504.44, "end": 507.03999999999996, "text": " I am running it and you see that it is not installed."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 507.03999999999996, "end": 508.24, "text": " Simple hi is written."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 508.24, "end": 511.84, "text": " But on the other hand, if I write import tensorflow here,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 511.84, "end": 513.64, "text": " I will show you that if I write tensorflow,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 513.64, "end": 515.64, "text": " then tensorflow will start installing here."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 515.64, "end": 519.4399999999999, "text": " You see here, it has started installing tensorflow."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 519.4399999999999, "end": 521.4399999999999, "text": " Because tensorflow is not a built-in module."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 521.4399999999999, "end": 525.04, "text": " It is an external module which needs to be downloaded from the internet and brought."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 525.04, "end": 526.64, "text": " That's why it is being brought."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 526.64, "end": 528.84, "text": " So external modules have to be brought."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 528.84, "end": 531.24, "text": " Like the stuff in your house which is finished at home,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 531.24, "end": 533.04, "text": " you have to bring it daily."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 533.04, "end": 534.04, "text": " You have to bring milk."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 534.04, "end": 535.64, "text": " But you don't have to bring the plate daily."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 535.64, "end": 536.4399999999999, "text": " Because it is in your house."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 536.4399999999999, "end": 537.64, "text": " So the plate is a built-in module."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 537.64, "end": 539.64, "text": " And the milk you are bringing daily from outside,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 539.64, "end": 540.24, "text": " what is that?"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 540.24, "end": 541.84, "text": " That is an external module."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 541.84, "end": 542.84, "text": " It's fun."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 542.84, "end": 545.4399999999999, "text": " See here how to use pip command."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 545.44, "end": 547.44, "text": " I have told you that pip install pandas."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 547.44, "end": 548.44, "text": " Pandas will be installed."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 548.44, "end": 550.84, "text": " You can copy this code by using this button."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 550.84, "end": 552.6400000000001, "text": " So whatever code I am writing here,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 552.6400000000001, "end": 554.24, "text": " you copy it like this."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 554.24, "end": 556.24, "text": " And after this, paste it like this."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 556.24, "end": 556.6400000000001, "text": " Okay?"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 556.6400000000001, "end": 558.84, "text": " And you will be able to run it."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 558.84, "end": 560.0400000000001, "text": " So what happens in pandas?"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 560.0400000000001, "end": 561.84, "text": " There is a module called pandas"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 561.84, "end": 563.44, "text": " which has read csv function."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 563.44, "end": 565.44, "text": " CSV is a file like excel."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 565.44, "end": 566.44, "text": " You can read it."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 566.44, "end": 568.44, "text": " But don't get into this now."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 568.44, "end": 571.24, "text": " I am just telling you how these things work."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 571.24, "end": 574.44, "text": " In the coming time, I will make you read everything in detail."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 574.44, "end": 576.44, "text": " So don't worry about it."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 576.44, "end": 576.84, "text": " Okay?"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 576.84, "end": 578.44, "text": " Now many people are asking"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 578.44, "end": 580.44, "text": " which python tutorial should I follow?"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 580.44, "end": 582.84, "text": " So always follow the latest videos."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 582.84, "end": 584.44, "text": " There is a blast in the latest videos."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 584.44, "end": 586.44, "text": " So if you are watching the latest video,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 586.44, "end": 587.44, "text": " then follow it."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 587.44, "end": 588.44, "text": " And many people ask"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 588.44, "end": 590.44, "text": " which version of python should I use?"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 590.44, "end": 591.44, "text": " So I will tell them too."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 591.44, "end": 593.44, "text": " Use the latest version."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 593.44, "end": 595.0400000000001, "text": " If you come on the replate,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 595.0400000000001, "end": 597.0400000000001, "text": " then you don't need to worry about it."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 597.0400000000001, "end": 598.44, "text": " And I will tell you"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 598.44, "end": 600.0400000000001, "text": " as long as it's python 3,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 600.0400000000001, "end": 603.0400000000001, "text": " python 3.7, 3.11, 3.8."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 603.04, "end": 605.04, "text": " There won't be much difference in them."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 605.04, "end": 606.64, "text": " Your programs will work."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 606.64, "end": 608.64, "text": " Yes, but if python 4 comes"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 608.64, "end": 609.64, "text": " or python 5 comes,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 609.64, "end": 611.64, "text": " then it can be a major upgrade."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 611.64, "end": 612.64, "text": " It can be."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 612.64, "end": 614.04, "text": " There is no guarantee that"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 614.04, "end": 616.04, "text": " some things will remain the same in python 4."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 616.04, "end": 618.04, "text": " So that thing will also be worth seeing."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 618.04, "end": 620.04, "text": " But never take the tension of this thing"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 620.04, "end": 622.04, "text": " that which python do you want to use?"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 622.04, "end": 624.04, "text": " Am I watching python 3.11 tutorial?"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 624.04, "end": 626.04, "text": " So I can use 3.12 and see."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 626.04, "end": 628.04, "text": " Absolutely yes, you can see."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 628.04, "end": 629.04, "text": " Okay?"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 629.04, "end": 630.64, "text": " Basics will remain the same."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 630.64, "end": 632.64, "text": " Now the way we have this terminal,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 632.64, "end": 634.64, "text": " the same way there is a shell in replate."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 634.64, "end": 636.64, "text": " So if you go to shell and write python,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 636.64, "end": 638.64, "text": " then exactly the same thing will come."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 638.64, "end": 640.64, "text": " See python 3.8.12 is installed in it."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 640.64, "end": 642.64, "text": " So if I write here,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 642.64, "end": 644.64, "text": " print hello."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 644.64, "end": 646.64, "text": " Okay?"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 646.64, "end": 647.64, "text": " W does not come in hello."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 647.64, "end": 648.64, "text": " I know the spelling of hello."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 648.64, "end": 650.64, "text": " Okay friends, I will hit enter."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 650.64, "end": 652.64, "text": " See, it came here by writing hello."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 652.64, "end": 654.64, "text": " So this terminal is here."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 654.64, "end": 656.64, "text": " And your IDE is here"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 656.64, "end": 657.64, "text": " built in the browser."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 657.64, "end": 658.64, "text": " So it gets a little easier."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 658.64, "end": 660.64, "text": " Then I will also come here."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 660.64, "end": 662.64, "text": " And I will meet you below."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 662.64, "end": 664.64, "text": " Here in this window,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 664.64, "end": 666.64, "text": " which will float and then here"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 666.64, "end": 668.64, "text": " you will see the text tutorial written by me."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 668.64, "end": 670.64, "text": " I have written it with a lot of effort."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 670.64, "end": 672.64, "text": " So do not skip reading it."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 672.64, "end": 674.64, "text": " So you will have a very good learning experience."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 674.64, "end": 676.64, "text": " Our first python tutorial"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 676.64, "end": 678.64, "text": " was in it."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 678.64, "end": 680.64, "text": " We have crossed almost 3 lakh"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 680.64, "end": 682.64, "text": " views in 24 hours."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 682.64, "end": 684.64, "text": " So this video was"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 684.64, "end": 686.64, "text": " very trending."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 686.64, "end": 688.64, "text": " So you guys definitely access it."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 688.64, "end": 690.64, "text": " Click on the playlist and bookmark it."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 690.64, "end": 692.64, "text": " Click here and save the playlist."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 692.64, "end": 694.64, "text": " You guys are going to have a lot of fun."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 694.64, "end": 696.64, "text": " Python is a very amazing programming language."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 696.64, "end": 698.64, "text": " YouTube uses Python."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 698.64, "end": 700.64, "text": " Python is also used by Instagram."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 700.64, "end": 702.64, "text": " Python is also used by Facebook."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 702.64, "end": 704.64, "text": " Who uses Python?"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 704.64, "end": 706.64, "text": " In fact, the question is who does not use it?"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 706.64, "end": 708.64, "text": " Python is such a great versatile language"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 708.64, "end": 710.64, "text": " that almost all people,"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 710.64, "end": 712.64, "text": " all big companies use Python."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 712.64, "end": 714.64, "text": " Now it is clear to us that why we are"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 714.64, "end": 716.64, "text": " doing programming because we are humans."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 716.64, "end": 718.64, "text": " As humans, we do some things well."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 718.64, "end": 720.64, "text": " As a computer, the computer does some things well."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 720.64, "end": 722.64, "text": " So we want to get the computer to do"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 722.64, "end": 724.64, "text": " the work in which the computer is good."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 724.64, "end": 726.64, "text": " And we are doing the work in which we are good."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 726.64, "end": 728.64, "text": " We are doing it in our daily life."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 728.64, "end": 730.64, "text": " So that's why we use Python programming"}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 730.64, "end": 732.64, "text": " language because it is very easy."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 732.64, "end": 734.64, "text": " I definitely want to meet you in day 4."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 734.64, "end": 736.64, "text": " That's all for this video."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 736.64, "end": 738.64, "text": " Thank you so much for watching this video."}, {"number": "3", "title": "Modules and Pip  Python Tutorial", "start": 738.64, "end": 740.64, "text": " And I will see you next time."}], "text": " Welcome back to 100 days of code. In today's video, we'll talk about modules. And what is PIP? Modules are basically used to borrow other people's code. That means you can use someone else's code in your Python program with the help of modules. There are two types of modules. We have built-in modules. And we have external modules which are installed with the help of PIP. External modules are those codes that people have written and they want you to use their code in your Python program. Let's say I'm using this phone. I don't know what's going on inside this phone and how it's working. But I'm still able to use this phone. This is an external module for me. I don't know what its implementation is. But I'm able to use it. Built-in modules, on the other hand, are those modules that are shipped with the Python programming language. That means you don't need to install them externally. We use modules because we don't want to code every basic thing from scratch. If you're working in a big machine learning program, if you're making a self-driving car with artificial intelligence, you won't want to write a program to get an average of 10 numbers. Or you can write a program to get a geometric mean of 10 numbers again. It can have a human error. This code is written inside the modules. It's well-tested. It's written by experts. And because a lot of people have used it, there are very few chances of errors. Now, if you want, you can write a program from scratch for your understanding. But if you use modules, you'll save time and effort. And you'll be able to work on a big thing. Let's go to the computer screen and install some modules and see how they work. Let's get started. So guys, I'm inside my computer screen. And I'll open my Day 3 raffle here quickly. And here you'll get to see this video that I'm recording right now. But because this video is not recorded here, I'll put it aside. You'll get to see the video here. By the way, tell me. And along with that, I'll adjust it like this. You can adjust it as you like. I want to tell you quickly what modules are in Python. Whenever you write any code in Python programming language, you can write it in two ways. Either you're writing that code yourself or you can take help from modules. If you've installed Python in your computer and you go to your terminal and you write pip, you'll get to see a utility. Because I'm in Mac, pip3 will work in my computer. If you're in Linux or Mac, pip3 will work. Pip works in Windows. But you can see here, as soon as I wrote pip3, I got to see a lot of things here. If I write pip3 install pandas, now you don't need to know what pandas is, what I'm writing. So you can see here, it's collecting pandas. It's downloading a package from 1.1 MBPS. Let me explain what's going on here. When I write pip install pandas, then I command my pip that I want to install a package named pandas. Now what is pandas? It's a data analysis library, as you can see here. But let me tell you that you can use a lot of modules in the same way. Look here, I've used pandas. Now, this is a way to explain what pip is. When you were a kid, your mom used to send you things. And she used to tell you to go get milk, go get yogurt, or get bread, get butter. And whatever you brought home, it was available at your house. So you were basically the package manager of your house. Whatever you needed, you brought it from a useful place and kept it at home. In the same way, pip is a package manager. Whatever you need, it brings it from the internet and installs it in your Python interpreter. For example, it has installed pandas here, as you can see. Now I can use pandas. But do you need to bring everything? If you need a refrigerator, then there is a refrigerator in almost every house. And you don't need to bring the refrigerator from outside. It is a built-in module. It is available in your house. There is a needle in every house. There is a needle thread. There is a spoon in every house. There is a plate in every house. So these are all built-in modules. They are available in every house. So you don't need to bring it from outside every time. The same way, built-in modules and external modules work. So whatever module we need to install, we can install it with the help of pip. And after that, if I write Python 3 here, and if you are in Windows, then write Python. So you will get to see Python 3.11 in this way. Let me zoom in a little. Yes, it's fine now. So if I write import pandas here, then you see, I will not get to see the error. But if I write import sklearn here, then I will get to see the error. Module not found error. No module named sklearn. This happened because this module was not present in my computer. Now don't worry at all, what are all these things being written? You won't understand. I know. I'm just telling you for your understanding how modules are grabbed. So I will come out of Python's wrapper. I will write exit. Now if I want to install sklearn, then I will write pip3 install scikit-learn. Now when I use the package, I will write sklearn. But I will install it in the name of scikit-learn. So you can see it is installing. And it is installing at a very good speed. And now if I write python3 and import sklearn, then my work will be done. Now it is installing some dependencies, which may take some time. What is sklearn? It is a machine learning library. Are we using it now? Not just yet. Okay. So if I write sklearn here, then you will get to see the machine learning library in Python. We will do everything. We will make a blast. You don't worry. A lot of people are commenting to me right now that it is running very slow. We know a lot of things. I meet them after a few days. And when the difficulty level increases a little, and there will be an understanding, then it is guaranteed. You follow me step by step all day. Here I want to show you, as soon as it is installed, and I will write python3 after this, I want to show you import sklearn. The import sklearn will work here. You see, I will import sklearn. It will work. No, no error will come. Okay. So I will exit it here. Now this thing that we are able to see by writing python3 here, this is a repl. This is a repl. Repl means read, evaluate, print loop. Okay. We will not use it. We will write proper programs. And we will execute it by writing python scripts. And for this, I am using replit. Can you do it without replit? Absolutely it is possible. But I am using replit because replit is very convenient. Okay. So I will make a file here called main.py. And I will take the output of this console here. You see, as soon as I drag it and leave it here, I will get to see the output here. You will also get to see my video here. Which is going to be super convenient for you. So in main.py, what I will simply write here, I will write import pandas here. And you know what is the best thing about replit? As soon as I run it, it will detect that there is no pandas. So it will automatically install it. So don't be confused that why there is no error. The error did not come because replit has started installing it for your convenience. Replit wants you to have convenience when you are programming. But it is important for you to have concepts. If you run it here, you will get to see the error. Like I showed you. But in replit, you see, it has started installing pandas automatically for me. Because replit knows that if I have imported pandas, then definitely I want to use pandas. So why not install it automatically? Which I think is a very good thing about replit. So it has installed pandas in python. Now I will write print hi here. I write something like this. And now when I run it, it has been installed. Because pandas hi is visible here. So this is the specialty of replit. Now here for your convenience, I have written in the text that module is like a code library. Which someone else has written. And you can bring it in your program by using the import keyword. I will tell you more about this. Built-in modules and external modules. There are two types of modules. Built-in modules are those which are shipped with python programming language. So let's write built-in modules in python. And let's see which modules are built-in in python. Which modules are there which I don't need to install again and again. See here the list of all the modules has come. You can see here that there is a module named hashlib. Let's use it. Let's import it as hashlib. And let's see that when I import hashlib, will it be installed? So you see, as soon as I run it, I am running it and you see that it is not installed. Simple hi is written. But on the other hand, if I write import tensorflow here, I will show you that if I write tensorflow, then tensorflow will start installing here. You see here, it has started installing tensorflow. Because tensorflow is not a built-in module. It is an external module which needs to be downloaded from the internet and brought. That's why it is being brought. So external modules have to be brought. Like the stuff in your house which is finished at home, you have to bring it daily. You have to bring milk. But you don't have to bring the plate daily. Because it is in your house. So the plate is a built-in module. And the milk you are bringing daily from outside, what is that? That is an external module. It's fun. See here how to use pip command. I have told you that pip install pandas. Pandas will be installed. You can copy this code by using this button. So whatever code I am writing here, you copy it like this. And after this, paste it like this. Okay? And you will be able to run it. So what happens in pandas? There is a module called pandas which has read csv function. CSV is a file like excel. You can read it. But don't get into this now. I am just telling you how these things work. In the coming time, I will make you read everything in detail. So don't worry about it. Okay? Now many people are asking which python tutorial should I follow? So always follow the latest videos. There is a blast in the latest videos. So if you are watching the latest video, then follow it. And many people ask which version of python should I use? So I will tell them too. Use the latest version. If you come on the replate, then you don't need to worry about it. And I will tell you as long as it's python 3, python 3.7, 3.11, 3.8. There won't be much difference in them. Your programs will work. Yes, but if python 4 comes or python 5 comes, then it can be a major upgrade. It can be. There is no guarantee that some things will remain the same in python 4. So that thing will also be worth seeing. But never take the tension of this thing that which python do you want to use? Am I watching python 3.11 tutorial? So I can use 3.12 and see. Absolutely yes, you can see. Okay? Basics will remain the same. Now the way we have this terminal, the same way there is a shell in replate. So if you go to shell and write python, then exactly the same thing will come. See python 3.8.12 is installed in it. So if I write here, print hello. Okay? W does not come in hello. I know the spelling of hello. Okay friends, I will hit enter. See, it came here by writing hello. So this terminal is here. And your IDE is here built in the browser. So it gets a little easier. Then I will also come here. And I will meet you below. Here in this window, which will float and then here you will see the text tutorial written by me. I have written it with a lot of effort. So do not skip reading it. So you will have a very good learning experience. Our first python tutorial was in it. We have crossed almost 3 lakh views in 24 hours. So this video was very trending. So you guys definitely access it. Click on the playlist and bookmark it. Click here and save the playlist. You guys are going to have a lot of fun. Python is a very amazing programming language. YouTube uses Python. Python is also used by Instagram. Python is also used by Facebook. Who uses Python? In fact, the question is who does not use it? Python is such a great versatile language that almost all people, all big companies use Python. Now it is clear to us that why we are doing programming because we are humans. As humans, we do some things well. As a computer, the computer does some things well. So we want to get the computer to do the work in which the computer is good. And we are doing the work in which we are good. We are doing it in our daily life. So that's why we use Python programming language because it is very easy. I definitely want to meet you in day 4. That's all for this video. Thank you so much for watching this video. And I will see you next time."}
+{
+    "chunks": [
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 0.0,
+            "end": 2.6,
+            "text": " Welcome back to 100 days of code."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 2.6,
+            "end": 5.44,
+            "text": " In today's video, we'll talk about modules."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 5.44,
+            "end": 7.2,
+            "text": " And what is PIP?"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 7.2,
+            "end": 9.84,
+            "text": " Modules are basically used to borrow other people's code."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 9.84,
+            "end": 14.120000000000001,
+            "text": " That means you can use someone else's code in your Python program"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 14.120000000000001,
+            "end": 15.24,
+            "text": " with the help of modules."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 15.24,
+            "end": 16.56,
+            "text": " There are two types of modules."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 16.56,
+            "end": 18.0,
+            "text": " We have built-in modules."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 18.0,
+            "end": 19.72,
+            "text": " And we have external modules"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 19.72,
+            "end": 21.88,
+            "text": " which are installed with the help of PIP."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 21.88,
+            "end": 24.8,
+            "text": " External modules are those codes that people have written"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 24.8,
+            "end": 28.32,
+            "text": " and they want you to use their code in your Python program."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 28.32,
+            "end": 30.36,
+            "text": " Let's say I'm using this phone."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 30.36,
+            "end": 32.12,
+            "text": " I don't know what's going on inside this phone"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 32.12,
+            "end": 34.24,
+            "text": " and how it's working."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 34.24,
+            "end": 36.12,
+            "text": " But I'm still able to use this phone."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 36.12,
+            "end": 38.120000000000005,
+            "text": " This is an external module for me."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 38.120000000000005,
+            "end": 39.92,
+            "text": " I don't know what its implementation is."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 39.92,
+            "end": 41.120000000000005,
+            "text": " But I'm able to use it."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 41.120000000000005,
+            "end": 42.92,
+            "text": " Built-in modules, on the other hand,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 42.92,
+            "end": 46.64,
+            "text": " are those modules that are shipped with the Python programming language."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 46.64,
+            "end": 49.8,
+            "text": " That means you don't need to install them externally."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 49.8,
+            "end": 54.96,
+            "text": " We use modules because we don't want to code every basic thing from scratch."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 54.96,
+            "end": 57.84,
+            "text": " If you're working in a big machine learning program,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 57.84,
+            "end": 61.32,
+            "text": " if you're making a self-driving car with artificial intelligence,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 61.32,
+            "end": 65.04,
+            "text": " you won't want to write a program to get an average of 10 numbers."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 65.04,
+            "end": 68.48,
+            "text": " Or you can write a program to get a geometric mean of 10 numbers again."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 68.48,
+            "end": 69.88000000000001,
+            "text": " It can have a human error."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 69.88000000000001,
+            "end": 73.12,
+            "text": " This code is written inside the modules."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 73.12,
+            "end": 74.36,
+            "text": " It's well-tested."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 74.36,
+            "end": 75.96000000000001,
+            "text": " It's written by experts."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 75.96000000000001,
+            "end": 78.48,
+            "text": " And because a lot of people have used it,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 78.48,
+            "end": 80.96000000000001,
+            "text": " there are very few chances of errors."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 80.96000000000001,
+            "end": 83.36,
+            "text": " Now, if you want, you can write a program from scratch"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 83.36,
+            "end": 84.56,
+            "text": " for your understanding."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 84.60000000000001,
+            "end": 87.36,
+            "text": " But if you use modules,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 87.36,
+            "end": 89.16,
+            "text": " you'll save time and effort."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 89.16,
+            "end": 91.68,
+            "text": " And you'll be able to work on a big thing."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 91.68,
+            "end": 94.56,
+            "text": " Let's go to the computer screen and install some modules"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 94.56,
+            "end": 97.08,
+            "text": " and see how they work."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 97.08,
+            "end": 98.24000000000001,
+            "text": " Let's get started."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 107.48,
+            "end": 109.76,
+            "text": " So guys, I'm inside my computer screen."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 109.76,
+            "end": 113.04,
+            "text": " And I'll open my Day 3 raffle here quickly."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 113.04,
+            "end": 117.12,
+            "text": " And here you'll get to see this video that I'm recording right now."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 117.12,
+            "end": 119.4,
+            "text": " But because this video is not recorded here,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 119.4,
+            "end": 120.4,
+            "text": " I'll put it aside."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 120.4,
+            "end": 121.80000000000001,
+            "text": " You'll get to see the video here."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 121.80000000000001,
+            "end": 122.80000000000001,
+            "text": " By the way, tell me."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 122.80000000000001,
+            "end": 124.24000000000001,
+            "text": " And along with that,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 124.24000000000001,
+            "end": 126.36000000000001,
+            "text": " I'll adjust it like this."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 126.36000000000001,
+            "end": 129.6,
+            "text": " You can adjust it as you like."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 129.6,
+            "end": 131.28,
+            "text": " I want to tell you quickly"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 131.28,
+            "end": 134.04000000000002,
+            "text": " what modules are in Python."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 134.04000000000002,
+            "end": 138.52,
+            "text": " Whenever you write any code in Python programming language,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 138.52,
+            "end": 139.84,
+            "text": " you can write it in two ways."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 139.84,
+            "end": 141.72,
+            "text": " Either you're writing that code yourself"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 141.72,
+            "end": 144.2,
+            "text": " or you can take help from modules."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 144.2,
+            "end": 147.0,
+            "text": " If you've installed Python in your computer"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 147.0,
+            "end": 148.84,
+            "text": " and you go to your terminal"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 148.84,
+            "end": 150.16,
+            "text": " and you write pip,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 150.16,
+            "end": 152.12,
+            "text": " you'll get to see a utility."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 152.12,
+            "end": 155.0,
+            "text": " Because I'm in Mac, pip3 will work in my computer."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 155.0,
+            "end": 157.36,
+            "text": " If you're in Linux or Mac, pip3 will work."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 157.36,
+            "end": 159.07999999999998,
+            "text": " Pip works in Windows."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 159.07999999999998,
+            "end": 161.16,
+            "text": " But you can see here, as soon as I wrote pip3,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 161.16,
+            "end": 163.4,
+            "text": " I got to see a lot of things here."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 163.4,
+            "end": 166.48,
+            "text": " If I write pip3 install pandas,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 166.48,
+            "end": 168.8,
+            "text": " now you don't need to know what pandas is,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 168.8,
+            "end": 170.12,
+            "text": " what I'm writing."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 170.16,
+            "end": 172.88,
+            "text": " So you can see here, it's collecting pandas."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 172.88,
+            "end": 176.4,
+            "text": " It's downloading a package from 1.1 MBPS."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 176.4,
+            "end": 178.44,
+            "text": " Let me explain what's going on here."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 178.44,
+            "end": 180.48000000000002,
+            "text": " When I write pip install pandas,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 180.48000000000002,
+            "end": 183.12,
+            "text": " then I command my pip"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 183.12,
+            "end": 185.72,
+            "text": " that I want to install a package named pandas."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 185.72,
+            "end": 186.72,
+            "text": " Now what is pandas?"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 186.72,
+            "end": 188.4,
+            "text": " It's a data analysis library,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 188.4,
+            "end": 190.12,
+            "text": " as you can see here."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 190.12,
+            "end": 191.52,
+            "text": " But let me tell you"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 191.52,
+            "end": 194.6,
+            "text": " that you can use a lot of modules in the same way."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 194.6,
+            "end": 197.36,
+            "text": " Look here, I've used pandas."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 197.36,
+            "end": 199.64000000000001,
+            "text": " Now, this is a way to explain"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 200.04,
+            "end": 201.92,
+            "text": " what pip is."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 201.92,
+            "end": 205.32,
+            "text": " When you were a kid, your mom used to send you things."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 205.32,
+            "end": 207.23999999999998,
+            "text": " And she used to tell you to go get milk,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 207.23999999999998,
+            "end": 208.48,
+            "text": " go get yogurt,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 208.48,
+            "end": 210.39999999999998,
+            "text": " or get bread, get butter."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 210.39999999999998,
+            "end": 212.27999999999997,
+            "text": " And whatever you brought home,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 212.27999999999997,
+            "end": 213.67999999999998,
+            "text": " it was available at your house."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 213.67999999999998,
+            "end": 216.04,
+            "text": " So you were basically the package manager of your house."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 216.04,
+            "end": 217.56,
+            "text": " Whatever you needed,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 217.56,
+            "end": 219.83999999999997,
+            "text": " you brought it from a useful place and kept it at home."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 219.83999999999997,
+            "end": 222.39999999999998,
+            "text": " In the same way, pip is a package manager."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 222.39999999999998,
+            "end": 223.44,
+            "text": " Whatever you need,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 223.44,
+            "end": 224.51999999999998,
+            "text": " it brings it from the internet"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 224.51999999999998,
+            "end": 227.04,
+            "text": " and installs it in your Python interpreter."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 227.04,
+            "end": 229.76,
+            "text": " For example, it has installed pandas here,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 229.76,
+            "end": 231.0,
+            "text": " as you can see."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 231.0,
+            "end": 233.23999999999998,
+            "text": " Now I can use pandas."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 233.23999999999998,
+            "end": 235.48,
+            "text": " But do you need to bring everything?"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 235.48,
+            "end": 237.68,
+            "text": " If you need a refrigerator,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 237.68,
+            "end": 239.32,
+            "text": " then there is a refrigerator in almost every house."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 239.32,
+            "end": 242.56,
+            "text": " And you don't need to bring the refrigerator from outside."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 242.56,
+            "end": 244.48,
+            "text": " It is a built-in module."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 244.48,
+            "end": 245.92,
+            "text": " It is available in your house."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 245.92,
+            "end": 247.6,
+            "text": " There is a needle in every house."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 247.6,
+            "end": 248.6,
+            "text": " There is a needle thread."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 248.6,
+            "end": 249.88,
+            "text": " There is a spoon in every house."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 249.88,
+            "end": 250.79999999999998,
+            "text": " There is a plate in every house."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 250.79999999999998,
+            "end": 252.6,
+            "text": " So these are all built-in modules."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 252.6,
+            "end": 253.68,
+            "text": " They are available in every house."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 253.68,
+            "end": 256.28,
+            "text": " So you don't need to bring it from outside every time."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 256.32,
+            "end": 258.76,
+            "text": " The same way, built-in modules and external modules work."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 258.76,
+            "end": 260.35999999999996,
+            "text": " So whatever module we need to install,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 260.35999999999996,
+            "end": 262.4,
+            "text": " we can install it with the help of pip."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 262.4,
+            "end": 264.35999999999996,
+            "text": " And after that, if I write Python 3 here,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 264.35999999999996,
+            "end": 266.23999999999995,
+            "text": " and if you are in Windows, then write Python."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 266.23999999999995,
+            "end": 269.0,
+            "text": " So you will get to see Python 3.11 in this way."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 269.0,
+            "end": 270.71999999999997,
+            "text": " Let me zoom in a little."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 270.71999999999997,
+            "end": 271.55999999999995,
+            "text": " Yes, it's fine now."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 271.55999999999995,
+            "end": 273.71999999999997,
+            "text": " So if I write import pandas here,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 273.71999999999997,
+            "end": 275.96,
+            "text": " then you see, I will not get to see the error."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 275.96,
+            "end": 278.96,
+            "text": " But if I write import sklearn here,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 278.96,
+            "end": 280.44,
+            "text": " then I will get to see the error."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 280.44,
+            "end": 281.52,
+            "text": " Module not found error."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 281.52,
+            "end": 283.4,
+            "text": " No module named sklearn."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 283.44,
+            "end": 286.32,
+            "text": " This happened because this module was not present in my computer."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 286.32,
+            "end": 288.15999999999997,
+            "text": " Now don't worry at all,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 288.15999999999997,
+            "end": 289.47999999999996,
+            "text": " what are all these things being written?"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 289.47999999999996,
+            "end": 290.52,
+            "text": " You won't understand."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 290.52,
+            "end": 291.28,
+            "text": " I know."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 291.28,
+            "end": 293.35999999999996,
+            "text": " I'm just telling you for your understanding"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 293.35999999999996,
+            "end": 295.52,
+            "text": " how modules are grabbed."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 295.52,
+            "end": 297.47999999999996,
+            "text": " So I will come out of Python's wrapper."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 297.47999999999996,
+            "end": 298.28,
+            "text": " I will write exit."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 298.28,
+            "end": 300.59999999999997,
+            "text": " Now if I want to install sklearn,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 300.59999999999997,
+            "end": 303.79999999999995,
+            "text": " then I will write pip3 install scikit-learn."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 303.79999999999995,
+            "end": 306.0,
+            "text": " Now when I use the package, I will write sklearn."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 306.0,
+            "end": 308.4,
+            "text": " But I will install it in the name of scikit-learn."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 308.4,
+            "end": 309.71999999999997,
+            "text": " So you can see it is installing."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 309.71999999999997,
+            "end": 311.59999999999997,
+            "text": " And it is installing at a very good speed."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 311.6,
+            "end": 315.16,
+            "text": " And now if I write python3 and import sklearn,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 315.16,
+            "end": 316.20000000000005,
+            "text": " then my work will be done."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 316.20000000000005,
+            "end": 318.16,
+            "text": " Now it is installing some dependencies,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 318.16,
+            "end": 319.84000000000003,
+            "text": " which may take some time."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 319.84000000000003,
+            "end": 320.48,
+            "text": " What is sklearn?"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 320.48,
+            "end": 321.8,
+            "text": " It is a machine learning library."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 321.8,
+            "end": 322.96000000000004,
+            "text": " Are we using it now?"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 322.96000000000004,
+            "end": 324.16,
+            "text": " Not just yet."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 324.16,
+            "end": 324.72,
+            "text": " Okay."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 324.72,
+            "end": 327.04,
+            "text": " So if I write sklearn here,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 327.04,
+            "end": 330.40000000000003,
+            "text": " then you will get to see the machine learning library in Python."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 330.40000000000003,
+            "end": 331.88,
+            "text": " We will do everything."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 331.88,
+            "end": 332.64000000000004,
+            "text": " We will make a blast."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 332.64000000000004,
+            "end": 333.8,
+            "text": " You don't worry."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 333.8,
+            "end": 336.72,
+            "text": " A lot of people are commenting to me right now that it is running very slow."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 336.72,
+            "end": 338.36,
+            "text": " We know a lot of things."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 338.36,
+            "end": 339.8,
+            "text": " I meet them after a few days."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 339.8,
+            "end": 341.8,
+            "text": " And when the difficulty level increases a little,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 341.8,
+            "end": 343.08,
+            "text": " and there will be an understanding,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 343.08,
+            "end": 344.04,
+            "text": " then it is guaranteed."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 344.04,
+            "end": 345.92,
+            "text": " You follow me step by step all day."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 345.92,
+            "end": 348.12,
+            "text": " Here I want to show you,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 348.12,
+            "end": 350.68,
+            "text": " as soon as it is installed,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 350.68,
+            "end": 353.08000000000004,
+            "text": " and I will write python3 after this,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 353.08000000000004,
+            "end": 355.08000000000004,
+            "text": " I want to show you import sklearn."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 355.08000000000004,
+            "end": 359.92,
+            "text": " The import sklearn will work here."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 359.92,
+            "end": 361.08000000000004,
+            "text": " You see, I will import sklearn."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 361.08000000000004,
+            "end": 361.68,
+            "text": " It will work."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 361.68,
+            "end": 362.52,
+            "text": " No, no error will come."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 362.52,
+            "end": 363.0,
+            "text": " Okay."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 363.0,
+            "end": 364.72,
+            "text": " So I will exit it here."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 364.72,
+            "end": 369.52,
+            "text": " Now this thing that we are able to see by writing python3 here,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 369.52,
+            "end": 370.52,
+            "text": " this is a repl."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 370.52,
+            "end": 371.52,
+            "text": " This is a repl."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 371.52,
+            "end": 375.52,
+            "text": " Repl means read, evaluate, print loop."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 375.52,
+            "end": 376.24,
+            "text": " Okay."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 376.24,
+            "end": 377.52,
+            "text": " We will not use it."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 377.52,
+            "end": 378.84,
+            "text": " We will write proper programs."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 378.84,
+            "end": 382.03999999999996,
+            "text": " And we will execute it by writing python scripts."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 382.03999999999996,
+            "end": 383.84,
+            "text": " And for this, I am using replit."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 383.84,
+            "end": 385.52,
+            "text": " Can you do it without replit?"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 385.52,
+            "end": 386.91999999999996,
+            "text": " Absolutely it is possible."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 386.91999999999996,
+            "end": 390.64,
+            "text": " But I am using replit because replit is very convenient."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 390.64,
+            "end": 390.91999999999996,
+            "text": " Okay."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 390.91999999999996,
+            "end": 394.64,
+            "text": " So I will make a file here called main.py."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 394.64,
+            "end": 397.03999999999996,
+            "text": " And I will take the output of this console here."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 397.03999999999996,
+            "end": 399.44,
+            "text": " You see, as soon as I drag it and leave it here,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 399.44,
+            "end": 401.04,
+            "text": " I will get to see the output here."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 401.04,
+            "end": 403.04,
+            "text": " You will also get to see my video here."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 403.04,
+            "end": 405.24,
+            "text": " Which is going to be super convenient for you."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 405.24,
+            "end": 408.24,
+            "text": " So in main.py, what I will simply write here,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 408.24,
+            "end": 410.24,
+            "text": " I will write import pandas here."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 410.24,
+            "end": 412.04,
+            "text": " And you know what is the best thing about replit?"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 412.04,
+            "end": 415.44,
+            "text": " As soon as I run it, it will detect that there is no pandas."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 415.44,
+            "end": 417.44,
+            "text": " So it will automatically install it."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 417.44,
+            "end": 419.64,
+            "text": " So don't be confused that why there is no error."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 419.64,
+            "end": 424.84,
+            "text": " The error did not come because replit has started installing it for your convenience."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 424.84,
+            "end": 428.44,
+            "text": " Replit wants you to have convenience when you are programming."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 428.44,
+            "end": 430.24,
+            "text": " But it is important for you to have concepts."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 430.24,
+            "end": 432.44,
+            "text": " If you run it here, you will get to see the error."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 432.44,
+            "end": 434.04,
+            "text": " Like I showed you."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 434.04,
+            "end": 438.04,
+            "text": " But in replit, you see, it has started installing pandas automatically for me."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 438.04,
+            "end": 441.44,
+            "text": " Because replit knows that if I have imported pandas,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 441.44,
+            "end": 443.64,
+            "text": " then definitely I want to use pandas."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 443.64,
+            "end": 446.24,
+            "text": " So why not install it automatically?"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 446.24,
+            "end": 448.84,
+            "text": " Which I think is a very good thing about replit."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 448.84,
+            "end": 451.44,
+            "text": " So it has installed pandas in python."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 451.44,
+            "end": 454.84,
+            "text": " Now I will write print hi here."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 454.84,
+            "end": 455.64,
+            "text": " I write something like this."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 455.64,
+            "end": 457.84,
+            "text": " And now when I run it, it has been installed."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 457.84,
+            "end": 460.64,
+            "text": " Because pandas hi is visible here."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 460.64,
+            "end": 462.64,
+            "text": " So this is the specialty of replit."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 462.64,
+            "end": 466.23999999999995,
+            "text": " Now here for your convenience, I have written in the text that"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 466.23999999999995,
+            "end": 468.03999999999996,
+            "text": " module is like a code library."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 468.03999999999996,
+            "end": 469.03999999999996,
+            "text": " Which someone else has written."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 469.03999999999996,
+            "end": 471.84,
+            "text": " And you can bring it in your program by using the import keyword."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 471.84,
+            "end": 473.84,
+            "text": " I will tell you more about this."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 473.84,
+            "end": 475.64,
+            "text": " Built-in modules and external modules."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 475.64,
+            "end": 476.84,
+            "text": " There are two types of modules."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 476.84,
+            "end": 480.03999999999996,
+            "text": " Built-in modules are those which are shipped with python programming language."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 480.03999999999996,
+            "end": 483.64,
+            "text": " So let's write built-in modules in python."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 483.64,
+            "end": 486.64,
+            "text": " And let's see which modules are built-in in python."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 486.64,
+            "end": 489.44,
+            "text": " Which modules are there which I don't need to install again and again."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 489.44,
+            "end": 492.24,
+            "text": " See here the list of all the modules has come."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 492.24,
+            "end": 495.44,
+            "text": " You can see here that there is a module named hashlib."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 495.44,
+            "end": 496.03999999999996,
+            "text": " Let's use it."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 496.03999999999996,
+            "end": 498.03999999999996,
+            "text": " Let's import it as hashlib."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 498.03999999999996,
+            "end": 500.84,
+            "text": " And let's see that when I import hashlib,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 500.84,
+            "end": 502.44,
+            "text": " will it be installed?"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 502.44,
+            "end": 504.44,
+            "text": " So you see, as soon as I run it,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 504.44,
+            "end": 507.03999999999996,
+            "text": " I am running it and you see that it is not installed."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 507.03999999999996,
+            "end": 508.24,
+            "text": " Simple hi is written."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 508.24,
+            "end": 511.84,
+            "text": " But on the other hand, if I write import tensorflow here,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 511.84,
+            "end": 513.64,
+            "text": " I will show you that if I write tensorflow,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 513.64,
+            "end": 515.64,
+            "text": " then tensorflow will start installing here."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 515.64,
+            "end": 519.4399999999999,
+            "text": " You see here, it has started installing tensorflow."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 519.4399999999999,
+            "end": 521.4399999999999,
+            "text": " Because tensorflow is not a built-in module."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 521.4399999999999,
+            "end": 525.04,
+            "text": " It is an external module which needs to be downloaded from the internet and brought."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 525.04,
+            "end": 526.64,
+            "text": " That's why it is being brought."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 526.64,
+            "end": 528.84,
+            "text": " So external modules have to be brought."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 528.84,
+            "end": 531.24,
+            "text": " Like the stuff in your house which is finished at home,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 531.24,
+            "end": 533.04,
+            "text": " you have to bring it daily."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 533.04,
+            "end": 534.04,
+            "text": " You have to bring milk."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 534.04,
+            "end": 535.64,
+            "text": " But you don't have to bring the plate daily."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 535.64,
+            "end": 536.4399999999999,
+            "text": " Because it is in your house."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 536.4399999999999,
+            "end": 537.64,
+            "text": " So the plate is a built-in module."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 537.64,
+            "end": 539.64,
+            "text": " And the milk you are bringing daily from outside,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 539.64,
+            "end": 540.24,
+            "text": " what is that?"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 540.24,
+            "end": 541.84,
+            "text": " That is an external module."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 541.84,
+            "end": 542.84,
+            "text": " It's fun."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 542.84,
+            "end": 545.4399999999999,
+            "text": " See here how to use pip command."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 545.44,
+            "end": 547.44,
+            "text": " I have told you that pip install pandas."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 547.44,
+            "end": 548.44,
+            "text": " Pandas will be installed."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 548.44,
+            "end": 550.84,
+            "text": " You can copy this code by using this button."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 550.84,
+            "end": 552.6400000000001,
+            "text": " So whatever code I am writing here,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 552.6400000000001,
+            "end": 554.24,
+            "text": " you copy it like this."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 554.24,
+            "end": 556.24,
+            "text": " And after this, paste it like this."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 556.24,
+            "end": 556.6400000000001,
+            "text": " Okay?"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 556.6400000000001,
+            "end": 558.84,
+            "text": " And you will be able to run it."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 558.84,
+            "end": 560.0400000000001,
+            "text": " So what happens in pandas?"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 560.0400000000001,
+            "end": 561.84,
+            "text": " There is a module called pandas"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 561.84,
+            "end": 563.44,
+            "text": " which has read csv function."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 563.44,
+            "end": 565.44,
+            "text": " CSV is a file like excel."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 565.44,
+            "end": 566.44,
+            "text": " You can read it."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 566.44,
+            "end": 568.44,
+            "text": " But don't get into this now."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 568.44,
+            "end": 571.24,
+            "text": " I am just telling you how these things work."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 571.24,
+            "end": 574.44,
+            "text": " In the coming time, I will make you read everything in detail."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 574.44,
+            "end": 576.44,
+            "text": " So don't worry about it."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 576.44,
+            "end": 576.84,
+            "text": " Okay?"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 576.84,
+            "end": 578.44,
+            "text": " Now many people are asking"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 578.44,
+            "end": 580.44,
+            "text": " which python tutorial should I follow?"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 580.44,
+            "end": 582.84,
+            "text": " So always follow the latest videos."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 582.84,
+            "end": 584.44,
+            "text": " There is a blast in the latest videos."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 584.44,
+            "end": 586.44,
+            "text": " So if you are watching the latest video,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 586.44,
+            "end": 587.44,
+            "text": " then follow it."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 587.44,
+            "end": 588.44,
+            "text": " And many people ask"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 588.44,
+            "end": 590.44,
+            "text": " which version of python should I use?"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 590.44,
+            "end": 591.44,
+            "text": " So I will tell them too."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 591.44,
+            "end": 593.44,
+            "text": " Use the latest version."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 593.44,
+            "end": 595.0400000000001,
+            "text": " If you come on the replate,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 595.0400000000001,
+            "end": 597.0400000000001,
+            "text": " then you don't need to worry about it."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 597.0400000000001,
+            "end": 598.44,
+            "text": " And I will tell you"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 598.44,
+            "end": 600.0400000000001,
+            "text": " as long as it's python 3,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 600.0400000000001,
+            "end": 603.0400000000001,
+            "text": " python 3.7, 3.11, 3.8."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 603.04,
+            "end": 605.04,
+            "text": " There won't be much difference in them."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 605.04,
+            "end": 606.64,
+            "text": " Your programs will work."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 606.64,
+            "end": 608.64,
+            "text": " Yes, but if python 4 comes"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 608.64,
+            "end": 609.64,
+            "text": " or python 5 comes,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 609.64,
+            "end": 611.64,
+            "text": " then it can be a major upgrade."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 611.64,
+            "end": 612.64,
+            "text": " It can be."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 612.64,
+            "end": 614.04,
+            "text": " There is no guarantee that"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 614.04,
+            "end": 616.04,
+            "text": " some things will remain the same in python 4."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 616.04,
+            "end": 618.04,
+            "text": " So that thing will also be worth seeing."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 618.04,
+            "end": 620.04,
+            "text": " But never take the tension of this thing"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 620.04,
+            "end": 622.04,
+            "text": " that which python do you want to use?"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 622.04,
+            "end": 624.04,
+            "text": " Am I watching python 3.11 tutorial?"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 624.04,
+            "end": 626.04,
+            "text": " So I can use 3.12 and see."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 626.04,
+            "end": 628.04,
+            "text": " Absolutely yes, you can see."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 628.04,
+            "end": 629.04,
+            "text": " Okay?"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 629.04,
+            "end": 630.64,
+            "text": " Basics will remain the same."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 630.64,
+            "end": 632.64,
+            "text": " Now the way we have this terminal,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 632.64,
+            "end": 634.64,
+            "text": " the same way there is a shell in replate."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 634.64,
+            "end": 636.64,
+            "text": " So if you go to shell and write python,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 636.64,
+            "end": 638.64,
+            "text": " then exactly the same thing will come."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 638.64,
+            "end": 640.64,
+            "text": " See python 3.8.12 is installed in it."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 640.64,
+            "end": 642.64,
+            "text": " So if I write here,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 642.64,
+            "end": 644.64,
+            "text": " print hello."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 644.64,
+            "end": 646.64,
+            "text": " Okay?"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 646.64,
+            "end": 647.64,
+            "text": " W does not come in hello."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 647.64,
+            "end": 648.64,
+            "text": " I know the spelling of hello."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 648.64,
+            "end": 650.64,
+            "text": " Okay friends, I will hit enter."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 650.64,
+            "end": 652.64,
+            "text": " See, it came here by writing hello."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 652.64,
+            "end": 654.64,
+            "text": " So this terminal is here."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 654.64,
+            "end": 656.64,
+            "text": " And your IDE is here"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 656.64,
+            "end": 657.64,
+            "text": " built in the browser."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 657.64,
+            "end": 658.64,
+            "text": " So it gets a little easier."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 658.64,
+            "end": 660.64,
+            "text": " Then I will also come here."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 660.64,
+            "end": 662.64,
+            "text": " And I will meet you below."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 662.64,
+            "end": 664.64,
+            "text": " Here in this window,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 664.64,
+            "end": 666.64,
+            "text": " which will float and then here"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 666.64,
+            "end": 668.64,
+            "text": " you will see the text tutorial written by me."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 668.64,
+            "end": 670.64,
+            "text": " I have written it with a lot of effort."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 670.64,
+            "end": 672.64,
+            "text": " So do not skip reading it."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 672.64,
+            "end": 674.64,
+            "text": " So you will have a very good learning experience."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 674.64,
+            "end": 676.64,
+            "text": " Our first python tutorial"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 676.64,
+            "end": 678.64,
+            "text": " was in it."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 678.64,
+            "end": 680.64,
+            "text": " We have crossed almost 3 lakh"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 680.64,
+            "end": 682.64,
+            "text": " views in 24 hours."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 682.64,
+            "end": 684.64,
+            "text": " So this video was"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 684.64,
+            "end": 686.64,
+            "text": " very trending."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 686.64,
+            "end": 688.64,
+            "text": " So you guys definitely access it."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 688.64,
+            "end": 690.64,
+            "text": " Click on the playlist and bookmark it."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 690.64,
+            "end": 692.64,
+            "text": " Click here and save the playlist."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 692.64,
+            "end": 694.64,
+            "text": " You guys are going to have a lot of fun."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 694.64,
+            "end": 696.64,
+            "text": " Python is a very amazing programming language."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 696.64,
+            "end": 698.64,
+            "text": " YouTube uses Python."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 698.64,
+            "end": 700.64,
+            "text": " Python is also used by Instagram."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 700.64,
+            "end": 702.64,
+            "text": " Python is also used by Facebook."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 702.64,
+            "end": 704.64,
+            "text": " Who uses Python?"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 704.64,
+            "end": 706.64,
+            "text": " In fact, the question is who does not use it?"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 706.64,
+            "end": 708.64,
+            "text": " Python is such a great versatile language"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 708.64,
+            "end": 710.64,
+            "text": " that almost all people,"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 710.64,
+            "end": 712.64,
+            "text": " all big companies use Python."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 712.64,
+            "end": 714.64,
+            "text": " Now it is clear to us that why we are"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 714.64,
+            "end": 716.64,
+            "text": " doing programming because we are humans."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 716.64,
+            "end": 718.64,
+            "text": " As humans, we do some things well."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 718.64,
+            "end": 720.64,
+            "text": " As a computer, the computer does some things well."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 720.64,
+            "end": 722.64,
+            "text": " So we want to get the computer to do"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 722.64,
+            "end": 724.64,
+            "text": " the work in which the computer is good."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 724.64,
+            "end": 726.64,
+            "text": " And we are doing the work in which we are good."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 726.64,
+            "end": 728.64,
+            "text": " We are doing it in our daily life."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 728.64,
+            "end": 730.64,
+            "text": " So that's why we use Python programming"
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 730.64,
+            "end": 732.64,
+            "text": " language because it is very easy."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 732.64,
+            "end": 734.64,
+            "text": " I definitely want to meet you in day 4."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 734.64,
+            "end": 736.64,
+            "text": " That's all for this video."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 736.64,
+            "end": 738.64,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "3",
+            "title": "Modules and Pip  Python Tutorial",
+            "start": 738.64,
+            "end": 740.64,
+            "text": " And I will see you next time."
+        }
+    ],
+    "text": " Welcome back to 100 days of code. In today's video, we'll talk about modules. And what is PIP? Modules are basically used to borrow other people's code. That means you can use someone else's code in your Python program with the help of modules. There are two types of modules. We have built-in modules. And we have external modules which are installed with the help of PIP. External modules are those codes that people have written and they want you to use their code in your Python program. Let's say I'm using this phone. I don't know what's going on inside this phone and how it's working. But I'm still able to use this phone. This is an external module for me. I don't know what its implementation is. But I'm able to use it. Built-in modules, on the other hand, are those modules that are shipped with the Python programming language. That means you don't need to install them externally. We use modules because we don't want to code every basic thing from scratch. If you're working in a big machine learning program, if you're making a self-driving car with artificial intelligence, you won't want to write a program to get an average of 10 numbers. Or you can write a program to get a geometric mean of 10 numbers again. It can have a human error. This code is written inside the modules. It's well-tested. It's written by experts. And because a lot of people have used it, there are very few chances of errors. Now, if you want, you can write a program from scratch for your understanding. But if you use modules, you'll save time and effort. And you'll be able to work on a big thing. Let's go to the computer screen and install some modules and see how they work. Let's get started. So guys, I'm inside my computer screen. And I'll open my Day 3 raffle here quickly. And here you'll get to see this video that I'm recording right now. But because this video is not recorded here, I'll put it aside. You'll get to see the video here. By the way, tell me. And along with that, I'll adjust it like this. You can adjust it as you like. I want to tell you quickly what modules are in Python. Whenever you write any code in Python programming language, you can write it in two ways. Either you're writing that code yourself or you can take help from modules. If you've installed Python in your computer and you go to your terminal and you write pip, you'll get to see a utility. Because I'm in Mac, pip3 will work in my computer. If you're in Linux or Mac, pip3 will work. Pip works in Windows. But you can see here, as soon as I wrote pip3, I got to see a lot of things here. If I write pip3 install pandas, now you don't need to know what pandas is, what I'm writing. So you can see here, it's collecting pandas. It's downloading a package from 1.1 MBPS. Let me explain what's going on here. When I write pip install pandas, then I command my pip that I want to install a package named pandas. Now what is pandas? It's a data analysis library, as you can see here. But let me tell you that you can use a lot of modules in the same way. Look here, I've used pandas. Now, this is a way to explain what pip is. When you were a kid, your mom used to send you things. And she used to tell you to go get milk, go get yogurt, or get bread, get butter. And whatever you brought home, it was available at your house. So you were basically the package manager of your house. Whatever you needed, you brought it from a useful place and kept it at home. In the same way, pip is a package manager. Whatever you need, it brings it from the internet and installs it in your Python interpreter. For example, it has installed pandas here, as you can see. Now I can use pandas. But do you need to bring everything? If you need a refrigerator, then there is a refrigerator in almost every house. And you don't need to bring the refrigerator from outside. It is a built-in module. It is available in your house. There is a needle in every house. There is a needle thread. There is a spoon in every house. There is a plate in every house. So these are all built-in modules. They are available in every house. So you don't need to bring it from outside every time. The same way, built-in modules and external modules work. So whatever module we need to install, we can install it with the help of pip. And after that, if I write Python 3 here, and if you are in Windows, then write Python. So you will get to see Python 3.11 in this way. Let me zoom in a little. Yes, it's fine now. So if I write import pandas here, then you see, I will not get to see the error. But if I write import sklearn here, then I will get to see the error. Module not found error. No module named sklearn. This happened because this module was not present in my computer. Now don't worry at all, what are all these things being written? You won't understand. I know. I'm just telling you for your understanding how modules are grabbed. So I will come out of Python's wrapper. I will write exit. Now if I want to install sklearn, then I will write pip3 install scikit-learn. Now when I use the package, I will write sklearn. But I will install it in the name of scikit-learn. So you can see it is installing. And it is installing at a very good speed. And now if I write python3 and import sklearn, then my work will be done. Now it is installing some dependencies, which may take some time. What is sklearn? It is a machine learning library. Are we using it now? Not just yet. Okay. So if I write sklearn here, then you will get to see the machine learning library in Python. We will do everything. We will make a blast. You don't worry. A lot of people are commenting to me right now that it is running very slow. We know a lot of things. I meet them after a few days. And when the difficulty level increases a little, and there will be an understanding, then it is guaranteed. You follow me step by step all day. Here I want to show you, as soon as it is installed, and I will write python3 after this, I want to show you import sklearn. The import sklearn will work here. You see, I will import sklearn. It will work. No, no error will come. Okay. So I will exit it here. Now this thing that we are able to see by writing python3 here, this is a repl. This is a repl. Repl means read, evaluate, print loop. Okay. We will not use it. We will write proper programs. And we will execute it by writing python scripts. And for this, I am using replit. Can you do it without replit? Absolutely it is possible. But I am using replit because replit is very convenient. Okay. So I will make a file here called main.py. And I will take the output of this console here. You see, as soon as I drag it and leave it here, I will get to see the output here. You will also get to see my video here. Which is going to be super convenient for you. So in main.py, what I will simply write here, I will write import pandas here. And you know what is the best thing about replit? As soon as I run it, it will detect that there is no pandas. So it will automatically install it. So don't be confused that why there is no error. The error did not come because replit has started installing it for your convenience. Replit wants you to have convenience when you are programming. But it is important for you to have concepts. If you run it here, you will get to see the error. Like I showed you. But in replit, you see, it has started installing pandas automatically for me. Because replit knows that if I have imported pandas, then definitely I want to use pandas. So why not install it automatically? Which I think is a very good thing about replit. So it has installed pandas in python. Now I will write print hi here. I write something like this. And now when I run it, it has been installed. Because pandas hi is visible here. So this is the specialty of replit. Now here for your convenience, I have written in the text that module is like a code library. Which someone else has written. And you can bring it in your program by using the import keyword. I will tell you more about this. Built-in modules and external modules. There are two types of modules. Built-in modules are those which are shipped with python programming language. So let's write built-in modules in python. And let's see which modules are built-in in python. Which modules are there which I don't need to install again and again. See here the list of all the modules has come. You can see here that there is a module named hashlib. Let's use it. Let's import it as hashlib. And let's see that when I import hashlib, will it be installed? So you see, as soon as I run it, I am running it and you see that it is not installed. Simple hi is written. But on the other hand, if I write import tensorflow here, I will show you that if I write tensorflow, then tensorflow will start installing here. You see here, it has started installing tensorflow. Because tensorflow is not a built-in module. It is an external module which needs to be downloaded from the internet and brought. That's why it is being brought. So external modules have to be brought. Like the stuff in your house which is finished at home, you have to bring it daily. You have to bring milk. But you don't have to bring the plate daily. Because it is in your house. So the plate is a built-in module. And the milk you are bringing daily from outside, what is that? That is an external module. It's fun. See here how to use pip command. I have told you that pip install pandas. Pandas will be installed. You can copy this code by using this button. So whatever code I am writing here, you copy it like this. And after this, paste it like this. Okay? And you will be able to run it. So what happens in pandas? There is a module called pandas which has read csv function. CSV is a file like excel. You can read it. But don't get into this now. I am just telling you how these things work. In the coming time, I will make you read everything in detail. So don't worry about it. Okay? Now many people are asking which python tutorial should I follow? So always follow the latest videos. There is a blast in the latest videos. So if you are watching the latest video, then follow it. And many people ask which version of python should I use? So I will tell them too. Use the latest version. If you come on the replate, then you don't need to worry about it. And I will tell you as long as it's python 3, python 3.7, 3.11, 3.8. There won't be much difference in them. Your programs will work. Yes, but if python 4 comes or python 5 comes, then it can be a major upgrade. It can be. There is no guarantee that some things will remain the same in python 4. So that thing will also be worth seeing. But never take the tension of this thing that which python do you want to use? Am I watching python 3.11 tutorial? So I can use 3.12 and see. Absolutely yes, you can see. Okay? Basics will remain the same. Now the way we have this terminal, the same way there is a shell in replate. So if you go to shell and write python, then exactly the same thing will come. See python 3.8.12 is installed in it. So if I write here, print hello. Okay? W does not come in hello. I know the spelling of hello. Okay friends, I will hit enter. See, it came here by writing hello. So this terminal is here. And your IDE is here built in the browser. So it gets a little easier. Then I will also come here. And I will meet you below. Here in this window, which will float and then here you will see the text tutorial written by me. I have written it with a lot of effort. So do not skip reading it. So you will have a very good learning experience. Our first python tutorial was in it. We have crossed almost 3 lakh views in 24 hours. So this video was very trending. So you guys definitely access it. Click on the playlist and bookmark it. Click here and save the playlist. You guys are going to have a lot of fun. Python is a very amazing programming language. YouTube uses Python. Python is also used by Instagram. Python is also used by Facebook. Who uses Python? In fact, the question is who does not use it? Python is such a great versatile language that almost all people, all big companies use Python. Now it is clear to us that why we are doing programming because we are humans. As humans, we do some things well. As a computer, the computer does some things well. So we want to get the computer to do the work in which the computer is good. And we are doing the work in which we are good. We are doing it in our daily life. So that's why we use Python programming language because it is very easy. I definitely want to meet you in day 4. That's all for this video. Thank you so much for watching this video. And I will see you next time."
+}

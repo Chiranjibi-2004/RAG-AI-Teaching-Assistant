@@ -1,0 +1,46 @@
+# read chunks and create embeddings
+
+import requests
+import os
+import json
+import pandas as pd
+
+# embeddings
+def create_embeddings(texts_list):
+    r = requests.post("http://localhost:11434/api/embed",json={
+        "model":"bge-m3",
+        "input":texts_list
+    })
+
+    # print(r.json())
+    embedding = r.json()["embeddings"]
+    return embedding
+
+# read jsons
+
+jsons = os.listdir("jsons")  # List all the jsons
+my_dicts =[]
+chunk_id =0
+
+for json_file in jsons:
+    with open (f"jsons/{json_file}") as f:
+        content = json.load(f)
+    print(f"Creating embedding for {json_file}")
+    embeddings = create_embeddings([c['text'] for c in content['chunks']])     #List of all the chunks text
+
+
+    for i,chunk in enumerate(content["chunks"]):
+        chunk['chunk_id'] = chunk_id
+        chunk['embedding'] = embeddings[i]    # create_embeddings(chunk['text'])
+        chunk_id += 1
+        my_dicts.append(chunk)
+        
+# print(my_dicts)
+
+df =pd.DataFrame.from_records(my_dicts)
+print(df)
+# a =create_embeddings(["Cat sat on the mat","Harry dance on a mat"])
+# print(a)
+
+
+
