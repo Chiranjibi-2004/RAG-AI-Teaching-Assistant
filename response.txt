@@ -1,0 +1,58 @@
+import json
+
+# Assuming the JSON data is stored in a variable named 'video_chunks'
+video_chunks = json.loads('''
+[{"title":"Modules and Pip  Python Tutorial","number":"3","start":200.04,"end":201.92,"text":" what pip is."},{"title":"Modules and Pip  Python Tutorial","number":"3","start":5.44,"end":7.2,"text":" And what is PIP?"},{"title":"Modules and Pip  Python Tutorial","number":"3","start":180.48,"end":183.12,"text":" then I command my pip"},{"title":"Some Amazing Python Prog","number":"2","start":373.0,"end":375.0,"text":" By installing pip"},{"title":"Some Amazing Python Prog","number":"2","start":377.0,"end":379.0,"text":" Install pip and run them again"}]
+''')
+
+def get_teaching_location(question, video_number):
+    # Filter the video chunks based on the question
+    teaching_location = next((chunk for chunk in video_chunks if question.lower() in chunk['text'].lower()), None)
+    
+    # If a matching video is found, return its details
+    if teaching_location:
+        print(f"Video {video_number}:")
+        print(f"Title: {teaching_location['title']}")
+        print(f"Start Time: {teaching_location['start']} seconds")
+        print(f"End Time: {teaching_location['end']} seconds")
+    else:
+        print("No matching video found.")
+
+def get_teaching_duration(question, video_number):
+    # Filter the video chunks based on the question
+    teaching_duration = next((chunk for chunk in video_chunks if question.lower() in chunk['text'].lower()), None)
+    
+    # If a matching video is found, return its duration
+    if teaching_duration:
+        print(f"Video {video_number}:")
+        print(f"Duration: {(teaching_duration['end'] - teaching_duration['start'])} seconds")
+    else:
+        print("No matching video found.")
+
+def get_next_video_at_timestamp(question, video_number):
+    # Filter the video chunks based on the question
+    next_video = next((chunk for chunk in video_chunks if question.lower() in chunk['text'].lower()), None)
+    
+    # If a matching video is found, return its details
+    if next_video:
+        print(f"Video {video_number}:")
+        print(f"Next Video: {next_video['title']}")
+        print(f"Start Time: {next_video['start']} seconds")
+        print(f"End Time: {next_video['end']} seconds")
+    else:
+        print("No matching video found.")
+
+# Example usage
+question = "what is pip"
+video_number = 3
+get_teaching_location(question, video_number)
+print("\n")
+
+question = "duration of what is pip"
+video_number = 3
+get_teaching_duration(question, video_number)
+print("\n")
+
+question = "next python program after installing pip"
+video_number = 2
+get_next_video_at_timestamp(question, video_number)

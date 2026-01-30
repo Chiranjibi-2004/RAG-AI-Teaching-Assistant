@@ -1,0 +1,7 @@
+I am teaching python using 100 of code .Here are video subtitle chunks containing vodeo title ,video number ,start time in seconds,end time in seconds,the next at that time:
+
+[{"title":"Modules and Pip  Python Tutorial","number":"3","start":200.04,"end":201.92,"text":" what pip is."},{"title":"Modules and Pip  Python Tutorial","number":"3","start":5.44,"end":7.2,"text":" And what is PIP?"},{"title":"Modules and Pip  Python Tutorial","number":"3","start":180.48,"end":183.12,"text":" then I command my pip"},{"title":"Some Amazing Python Prog","number":"2","start":373.0,"end":375.0,"text":" By installing pip"},{"title":"Some Amazing Python Prog","number":"2","start":377.0,"end":379.0,"text":" Install pip and run them again"}]
+----------------------------------------------------------------
+
+"where pip was taught"
+User asked this question related to the video chunks, you have to answer where and how much content is taught in which video (in which video and at what timestamp) and guide the user to go to that particular video . If user asks unrelated question ,tell him that you can only answer questions related to the course
